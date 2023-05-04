@@ -6,16 +6,23 @@
 ### О проекте
 * [Техническое задание](https://github.com/AttractorSchool/ESDP-AP-10-1/wiki/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5#%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5)
 
-
 ### Отчеты по итерациям
 * [Отчеты по итерациям](https://github.com/AttractorSchool/ESDP-AP-10-1/wiki/%D0%9E%D1%82%D1%87%D0%B5%D1%82%D1%8B)
 
 ### Отчеты по итогам встреч с Заказчиком
 * [Итер#1 Отчет по встрече с Заказчиком](https://github.com/AttractorSchool/ESDP-AP-10-1/wiki/%D0%98%D1%82%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%231-%D0%9E%D1%82%D1%87%D0%B5%D1%82-%D0%BE--%D0%B2%D1%81%D1%82%D1%80%D0%B5%D1%87%D0%B5-%D1%81-%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D1%87%D0%B8%D0%BA%D0%BE%D0%BC)
 
-
-
 ### Библиотека
 * [Django](https://github.com/AttractorSchool/ESDP-AP-10-1/wiki/Django-framework)
 * [PostgreSQL](https://github.com/AttractorSchool/ESDP-AP-10-1/wiki/PostgreSQL)
 * [Django REST framework](https://github.com/AttractorSchool/ESDP-AP-10-1/wiki/Django-REST-framework)
+
+### Правила
+* [Как создавать и оформлять тикеты](https://github.com/AttractorSchool/ESDP-AP-10-1/wiki/%D0%9A%D0%B0%D0%BA-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%B2%D0%B0%D1%82%D1%8C-%D0%B8-%D0%BE%D1%84%D0%BE%D1%80%D0%BC%D0%BB%D1%8F%D1%82%D1%8C-%D1%82%D0%B8%D0%BA%D0%B5%D1%82%D1%8B)
+* [Оформление тикетов с типом "дефект" (defect)](https://github.com/AttractorSchool/ESDP-AP-10-1/wiki/%D0%9E%D1%84%D0%BE%D1%80%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%82%D0%B8%D0%BA%D0%B5%D1%82%D0%BE%D0%B2-%D1%81-%D1%82%D0%B8%D0%BF%D0%BE%D0%BC-%22%D0%B4%D0%B5%D1%84%D0%B5%D0%BA%D1%82%22-(defect))
+* [Оформление тикетов с типом "задача" (task)](https://github.com/AttractorSchool/ESDP-AP-10-1/wiki/%D0%9E%D1%84%D0%BE%D1%80%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%82%D0%B8%D0%BA%D0%B5%D1%82%D0%BE%D0%B2-%D1%81-%D1%82%D0%B8%D0%BF%D0%BE%D0%BC-%22%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B0%22-(task))
+* [Оформление тикетов с типом "улучшение" (enhancement)](https://github.com/AttractorSchool/ESDP-AP-10-1/wiki/%D0%9E%D1%84%D0%BE%D1%80%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%82%D0%B8%D0%BA%D0%B5%D1%82%D0%BE%D0%B2-%D1%81-%D1%82%D0%B8%D0%BF%D0%BE%D0%BC-%22%D1%83%D0%BB%D1%83%D1%87%D1%88%D0%B5%D0%BD%D0%B8%D0%B5%22-(enhancement))
+* [Приостановка работ над тикетом и статусы](https://github.com/AttractorSchool/ESDP-AP-10-1/wiki/%D0%9F%D1%80%D0%B8%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%82-%D0%BD%D0%B0%D0%B4-%D1%82%D0%B8%D0%BA%D0%B5%D1%82%D0%BE%D0%BC-%D0%B8-%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81%D1%8B)
+* [Оценка тикета](https://github.com/AttractorSchool/ESDP-AP-10-1/wiki/%D0%9E%D1%86%D0%B5%D0%BD%D0%BA%D0%B0-%D1%82%D0%B8%D0%BA%D0%B5%D1%82%D0%B0)
+* [Разъяснения по работе с тикетами](https://github.com/AttractorSchool/ESDP-AP-10-1/wiki/%D0%A0%D0%B0%D0%B7%D1%8A%D1%8F%D1%81%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5-%D1%81-%D1%82%D0%B8%D0%BA%D0%B5%D1%82%D0%B0%D0%BC%D0%B8)
+* [Как изменить сообщения коммита в Git](https://github.com/AttractorSchool/ESDP-AP-10-1/wiki/%D0%9A%D0%B0%D0%BA-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8%D1%82%D1%8C-%D1%81%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BA%D0%BE%D0%BC%D0%BC%D0%B8%D1%82%D0%B0-%D0%B2-Git)
