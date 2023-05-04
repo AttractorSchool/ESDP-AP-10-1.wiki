@@ -1,7 +1,7 @@
 ## Навигация
 
 ### О нас
-* [test url](https://github.com/AttractorSchool/ESDP-AP-10-1/wiki/_Sidebar/_edit)
+* [О нас](https://github.com/AttractorSchool/ESDP-AP-10-1/wiki/%D0%9E-%D0%BD%D0%B0%D1%81)
 
 #### Библиотеки
 * [Djanjo](https://github.com/AttractorSchool/ESDP-AP-10-1/wiki/Django-framework)
