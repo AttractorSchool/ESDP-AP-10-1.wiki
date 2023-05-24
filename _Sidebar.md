@@ -12,7 +12,7 @@
 ### Отчеты по итогам встреч с Заказчиком / ментором
 * [Итер#1 Отчет по встрече с Заказчиком / ментором](https://github.com/AttractorSchool/ESDP-AP-10-1/wiki/%D0%98%D1%82%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%231-%D0%9E%D1%82%D1%87%D0%B5%D1%82-%D0%BE--%D0%B2%D1%81%D1%82%D1%80%D0%B5%D1%87%D0%B5-%D1%81-%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D1%87%D0%B8%D0%BA%D0%BE%D0%BC)
 * [Итер#2 Отчет по встрече с Заказчиком / ментором](https://github.com/AttractorSchool/ESDP-AP-10-1/wiki/%D0%98%D1%82%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%232-%D0%9E%D1%82%D1%87%D0%B5%D1%82-%D0%BE-%D0%B2%D1%81%D1%82%D1%80%D0%B5%D1%87%D0%B5-%D1%81-%D0%BC%D0%B5%D0%BD%D1%82%D1%80%D0%BE%D0%BC-%D0%B8-%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D1%87%D0%B8%D0%BA%D0%BE%D0%BC)
-* [Итер#2 Отчет по встрече с Заказчиком / ментором]
+* [Итер#3 Отчет о встрече с Заказчикои / ментором](https://github.com/AttractorSchool/ESDP-AP-10-1/wiki/%D0%98%D1%82%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%233-%D0%9E%D1%82%D1%87%D0%B5%D1%82-%D0%BE-%D0%B2%D1%81%D1%82%D1%80%D0%B5%D1%87%D0%B5-%D1%81-%D0%BC%D0%B5%D0%BD%D1%82%D1%80%D0%BE%D0%BC-%D0%B8-%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D1%87%D0%B8%D0%BA%D0%BE%D0%BC)
 
 ### Библиотека
 * [Django](https://github.com/AttractorSchool/ESDP-AP-10-1/wiki/Django-framework)
